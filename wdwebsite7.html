@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shivdatta Stone Crusher & Infrastructure</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        html { scroll-behavior: smooth; }
+
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+            url('https://images.unsplash.com/photo-1541888946425-d81bb19480c5?auto=format&fit=crop&q=80&w=1920');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+
+<body class="bg-slate-50 text-slate-900 font-sans">
+
+<!-- NAVBAR -->
+<nav class="fixed w-full z-50 top-0 bg-slate-900/95 text-white shadow-2xl">
+    <div class="max-w-7xl mx-auto px-6 flex justify-between items-center h-20">
+        <div class="flex flex-col">
+            <span class="text-xl font-black uppercase text-blue-400">Shivdatta</span>
+            <span class="text-xs uppercase">Stone Crusher</span>
+        </div>
+
+        <div class="hidden md:flex space-x-10 text-sm uppercase">
+            <a href="#home" class="hover:text-blue-400">Home</a>
+            <a href="#products" class="hover:text-blue-400">Products</a>
+            <a href="#order" class="hover:text-blue-400">Order</a>
+            <a href="#gallery" class="hover:text-blue-400">Gallery</a>
+            <a href="#contact" class="hover:text-blue-400">Contact</a>
+        </div>
+
+        <a href="tel:9881709555" class="bg-blue-600 px-6 py-2 rounded-md font-bold flex items-center">
+            <i class="fas fa-phone-alt mr-2"></i> 9881709555
+        </a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero-section h-screen flex items-center justify-center text-center text-white px-6">
+    <div>
+        <h2 class="text-blue-400 uppercase mb-4">Building Strong Foundations</h2>
+        <h1 class="text-5xl md:text-7xl font-bold mb-6">Shivdatta Stone Crusher & Infrastructure</h1>
+        <p class="text-gray-300">High-quality construction materials in Sangli</p>
+    </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products" class="py-24 max-w-7xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center mb-12">Our Products</h2>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+        <div class="bg-white shadow-lg rounded-xl overflow-hidden">
+            <img src="C:\Users\saniy\shivdatta\images\stone6mm.jpg.jpeg" class="w-full h-48 object-cover" alt="6mm Stone">
+            <div class="p-4">
+                <h3 class="font-bold">6mm Stone</h3>
+                <p class="text-sm text-gray-600">Fine concrete</p>
+            </div>
+        </div>
+
+        <div class="bg-white shadow-lg rounded-xl overflow-hidden">
+            <img src="C:\Users\saniy\shivdatta\images\stone12mm.jpg.jpeg" class="w-full h-48 object-cover" alt="12mm Stone">
+            <div class="p-4">
+                <h3 class="font-bold">12mm Stone</h3>
+                <p class="text-sm text-gray-600">Slabs & roofing</p>
+            </div>
+        </div>
+
+        <div class="bg-white shadow-lg rounded-xl overflow-hidden">
+            <img src="C:\Users\saniy\shivdatta\images\stone20mm.jpg.jpeg" class="w-full h-48 object-cover" alt="20mm Stone">
+            <div class="p-4">
+                <h3 class="font-bold">20mm Stone</h3>
+                <p class="text-sm text-gray-600">Foundation</p>
+            </div>
+        </div>
+
+        <div class="bg-white shadow-lg rounded-xl overflow-hidden">
+            <img src="C:\Users\saniy\shivdatta\images\msand.jpg.jpeg" class="w-full h-48 object-cover" alt="M-Sand">
+            <div class="p-4">
+                <h3 class="font-bold">M-Sand</h3>
+                <p class="text-sm text-gray-600">Plastering</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ORDER -->
+<section id="order" class="py-24 bg-blue-50">
+    <div class="max-w-4xl mx-auto bg-white p-10 rounded-xl shadow-lg">
+        <h2 class="text-2xl font-bold text-center mb-6">Order Now</h2>
+
+        <form class="space-y-4">
+            <select class="w-full p-3 border rounded">
+                <option>6mm Stone</option>
+                <option>12mm Stone</option>
+                <option>20mm Stone</option>
+                <option>M-Sand</option>
+            </select>
+
+            <input type="number" placeholder="Quantity" class="w-full p-3 border rounded">
+
+            <textarea placeholder="Address" class="w-full p-3 border rounded"></textarea>
+
+            <button type="button" onclick="alert('Order Placed!')" class="w-full bg-blue-600 text-white p-3 rounded">
+                Place Order
+            </button>
+        </form>
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="py-24 bg-slate-900 text-white text-center">
+    <h2 class="text-3xl font-bold mb-12">Machinery</h2>
+
+    <div class="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto px-6">
+        <img src="C:\Users\saniy\shivdatta\images\Conecrusher.jpg.jpeg" class="rounded-lg" alt="Cone Crusher">
+        <img src="C:\Users\saniy\shivdatta\images\RawStone.jpg.jpeg" class="rounded-lg" alt="Raw Stone">
+        <img src="C:\Users\saniy\shivdatta\images\StoneCrusherPlant.jpg.jpeg" class="rounded-lg" alt="Crusher Plant">
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-24 max-w-6xl mx-auto px-6 text-center">
+    <h2 class="text-3xl font-bold mb-6">Contact</h2>
+
+    <p class="text-lg font-semibold">📞 9881709555</p>
+    <p>Sangli, Manerajuri, Maharashtra</p>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-slate-900 text-white text-center py-6">
+    <p>© 2026 Shivdatta Stone Crusher & Infrastructure</p>
+</footer>
+
+</body>
+</html>
